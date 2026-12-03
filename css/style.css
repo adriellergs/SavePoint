@@ -1,0 +1,116 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #fff5f8;
+    color: #713b50;
+}
+
+header {
+    background: #ffc5d3;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h2 {
+    margin: 0;
+}
+
+a {
+    color: #713b50;
+    text-decoration: none;
+}
+
+nav a {
+    margin-left: 20px;
+}
+
+main {
+    padding: 35px 20px;
+    text-align: center;
+    min-height: 80vh;
+}
+
+.controle {
+    width: 180px;
+    margin-top: 35px;
+}
+
+button, .botao {
+    display: inline-block;
+    background: #efa4bd;
+    color: #713b50;
+    border: 1px solid #d98ba6;
+    border-radius: 6px;
+    padding: 12px 20px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover, .botao:hover {
+    background: #ffc5d3;
+}
+
+form {
+    max-width: 450px;
+    margin: 25px auto;
+    text-align: left;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #d98ba6;
+    border-radius: 5px;
+    background: white;
+    color: #713b50;
+    font-size: 15px;
+}
+
+.botoes {
+    text-align: center;
+    margin-top: 30px;
+}
+
+table {
+    width: 100%;
+    max-width: 1000px;
+    margin: 25px auto;
+    border-collapse: collapse;
+    background: white;
+}
+
+th, td {
+    padding: 12px;
+    border: 1px solid #efa4bd;
+}
+
+th {
+    background: #ffc5d3;
+}
+
+.busca {
+    display: flex;
+    gap: 10px;
+}
+
+.acoes {
+    display: inline-block;
+    margin: 0;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+}
